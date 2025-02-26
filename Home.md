@@ -10,7 +10,7 @@
 
 ## Sobre mí
 
-    ¡Muy buenas! Soy Mario Fernández, estudiante de Ingeniería en Sistemas Audiovisuales y Multimedia, en la Escuela de Ingeniería de Fuenlabrada de la Universidad Rey Juan Carlos. Me apasiona el desarrollo web, tanto backend como frontend y siempre estoy ansioso por aprender nuevas tecnologías.
+¡Muy buenas! Soy [Mario Fernández], estudiante de Ingeniería en Sistemas Audiovisuales y Multimedia, en la Escuela de Ingeniería de Fuenlabrada de la Universidad Rey Juan Carlos. Me apasiona el desarrollo web, tanto backend como frontend y siempre estoy ansioso por aprender nuevas tecnologías.
 
 **Habilidades:**
 - HTML, CSS, JavaScript
