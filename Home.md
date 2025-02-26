@@ -22,6 +22,6 @@
 - **Correo institucional**: m.fernandezn.2021@alumnos.urjc.es
 - **Correo personal**: mariofernandeznavarro@gmail.com
 
-![Escuela de Ingeniería de Fuenlabrada](P0/wiki/logo-eif.svg)
+![Escuela de Ingeniería de Fuenlabrada](https://github.com/mfernandezn2021/LTAW-Practicas/blob/main/P0/wiki/logo-eif.svg)
 
 
