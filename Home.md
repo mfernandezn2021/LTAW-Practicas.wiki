@@ -1,3 +1,5 @@
+![Escuela de Ingeniería de Fuenlabrada](https://github.com/mfernandezn2021/LTAW-Practicas/blob/main/P0/wiki/logo-eif.png)
+
 # Wiki LTAW-Practicas
 
 ¡Bienvenido a la página principal de la wiki LTAW-Practicas! Aquí encontrarás información y toda la documentación relacionada con las prácticas de la asignatura LTAW.
@@ -6,6 +8,7 @@
 
 - [Sobre mí](#sobre-mí)
 - [Configuración técnica del equipo](#configuración-técnica)
+- [Enlaces útiles](#enlaces-útiles)
 
 
 ## Sobre mí
@@ -22,8 +25,6 @@
 - **Correo institucional**: [m.fernandezn.2021@alumnos.urjc.es](mailto:m.fernandezn.2021@alumnos.urjc.es)
 - **Correo personal**: [mariofernandeznavarro@gmail.com](mailto:mariofernandeznavarro@gmail.com)
 
-![Escuela de Ingeniería de Fuenlabrada](https://github.com/mfernandezn2021/LTAW-Practicas/blob/main/P0/wiki/logo-eif.png)
-
 
 ## Configuración técnica del equipo
 
@@ -39,4 +40,11 @@ Este es el equipo que estoy utilizando para mis prácticas de LTAW:
 | Periféricos | Ratón Razer Basilisk V3 X HyperSpeed, Doble pantalla:  AOC 27" QHD y Pantalla integrada 15" FHD |
 
 
+## Enlaces útiles
+
+- [Documentación de Node.js](https://nodejs.org/es/docs/)
+- [Mozilla Developer Network (MDN)](https://developer.mozilla.org/es/)
+- [W3Schools](https://www.w3schools.com/)
+- [Guías de GitHub](https://docs.github.com/es)
+- [API Devdocs](https://devdocs.io/)
 
