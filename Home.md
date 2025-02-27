@@ -5,7 +5,7 @@
 ## Índice de contenidos
 
 - [Sobre mí](#sobre-mí)
-- [Configuración técnica](#configuración-técnica)
+- [Configuración técnica del equipo](#configuración-técnica)
 
 
 ## Sobre mí
@@ -19,9 +19,24 @@
 
 *Contacta conmigo:*
 - [GitHub](https://github.com/mfernandezn2021)
-- **Correo institucional**: m.fernandezn.2021@alumnos.urjc.es
-- **Correo personal**: mariofernandeznavarro@gmail.com
+- **Correo institucional**: [m.fernandezn.2021@alumnos.urjc.es](mailto:m.fernandezn.2021@alumnos.urjc.es)
+- **Correo personal**: [mariofernandeznavarro@gmail.com](mailto:mariofernandeznavarro@gmail.com)
 
-![Escuela de Ingeniería de Fuenlabrada](https://github.com/mfernandezn2021/LTAW-Practicas/blob/main/P0/wiki/logo-eif.svg)
+![Escuela de Ingeniería de Fuenlabrada](https://github.com/mfernandezn2021/LTAW-Practicas/blob/main/P0/wiki/logo-eif.png)
+
+
+## Configuración técnica del equipo
+
+Este es el equipo que estoy utilizando para mis prácticas de LTAW:
+
+| Componente | Especificación |
+|------------|----------------|
+| CPU        | 11th Gen Intel® Core™ i7-1165G7 × 8 |
+| RAM        | 16GB DDR4 3200MHz |
+| Almacenamiento | SSD NVMe de 512 GB |
+| GPU        | Intel® Xe Graphics (TGL GT2) |
+| SO         | Ubuntu 24.04.2 LTS |
+| Periféricos | Ratón Razer Basilisk V3 X HyperSpeed, Doble pantalla:  AOC 27" QHD y Pantalla integrada 15" FHD |
+
 
 
