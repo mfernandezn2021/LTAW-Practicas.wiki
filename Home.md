@@ -1,6 +1,6 @@
 ![Escuela de Ingeniería de Fuenlabrada](https://github.com/mfernandezn2021/LTAW-Practicas/blob/main/P0/wiki/logo-eif.png)
 
-# Wiki LTAW-Practicas
+# 💻 Wiki LTAW-Practicas
 
 ¡Bienvenido a la página principal de la wiki LTAW-Practicas! Aquí encontrarás información y toda la documentación relacionada con las prácticas de la asignatura LTAW.
 
@@ -48,3 +48,12 @@ Este es el equipo que estoy utilizando para mis prácticas de LTAW:
 - [Guías de GitHub](https://docs.github.com/es)
 - [API Devdocs](https://devdocs.io/)
 
+
+
+## 📚 **Licencia**
+
+Este proyecto está licenciado bajo **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA)**.
+
+[LTAW-Practicas](https://github.com/mfernandezn2021/LTAW-Practicas)© 2025 by [Mario Fernández Navarro](https://github.com/mfernandezn2021) is licensed under **Creative Commons Attribution-NoDerivatives 4.0 International**
+
+![Licencia](https://github.com/mfernandezn2021/LTAW-Practicas/P0/wiki/by-nd.png)
