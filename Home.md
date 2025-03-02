@@ -56,4 +56,4 @@ Este proyecto está licenciado bajo **Creative Commons Attribution-ShareAlike 4.
 
 [LTAW-Practicas](https://github.com/mfernandezn2021/LTAW-Practicas)© 2025 by [Mario Fernández Navarro](https://github.com/mfernandezn2021) is licensed under **Creative Commons Attribution-NoDerivatives 4.0 International**
 
-![Licencia](https://github.com/mfernandezn2021/LTAW-Practicas/P0/wiki/by-nd.png)
+![Licencia](https://github.com/mfernandezn2021/LTAW-Practicas/blob/main/P0/wiki/by-nd.png)
