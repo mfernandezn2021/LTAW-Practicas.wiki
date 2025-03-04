@@ -40,6 +40,7 @@ Este es el equipo que estoy utilizando para mis prácticas de LTAW:
 | Periféricos | Ratón Razer Basilisk V3 X HyperSpeed, Doble pantalla:  AOC 27" QHD y Pantalla integrada 15" FHD |
 
 
+
 ## Enlaces útiles
 
 - [Documentación de Node.js](https://nodejs.org/es/docs/)
