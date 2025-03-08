@@ -62,4 +62,5 @@ Para cerrar el servidor HTTP, se debe presionar ```Ctrl + C```
 
 
 ## Documentación técnica
+Este proyecto consiste en el desarrollo de una tienda online, con un servidor HTTP que maneje solicitudes y sirva los archivos que se encuentran en memoria, también puede generar una página de error personalizada si es que algún recurso solicitado no está disponible.
 
