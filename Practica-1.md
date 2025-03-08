@@ -38,8 +38,10 @@ node -v
 npm install express
 ```
 3. Puedes instalar un IDE para ver el proyecto, se ha utilizado y se recomienda [Visual Studio Code](https://code.visualstudio.com/download). Esto es una herramienta prescindible para ejecutar el proyecto.  
-  
-Una vez instaladas las herramientas necesarias, tienes dos formas de ejecutar el **servidor web** y así visualizar la tienda online
+
+
+## Ejecución del Servidor
+Una vez instaladas las herramientas necesarias, puedes ejecutar el **servidor web** y así visualizar la tienda online
 1. Abre una terminal y desde la linea de comandos puedes clonar el repositorio mediante lo siguiente
 ```bash
 git clone https://github.com/mfernandezn2021/LTAW-Practicas.git
@@ -53,4 +55,11 @@ Al ejecutar esto podrás ver en el terminal que el servidor HTTP está funcionan
 - Para acceder a la tienda online tienes dos opciones: 
   - Pinchar en la URL que se observa en el terminal
   - Abrir el navegador y en la barra de busqueda escribe lo siguiente ```https://localhost:2000/```
+Con estos pasos deberías poder ver la página principal de la tienda online.
+
+### Proceso de cierre del servidor
+Para cerrar el servidor HTTP, se debe presionar ```Ctrl + C```
+
+
+## Documentación técnica
 
