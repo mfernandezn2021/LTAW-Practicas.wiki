@@ -28,10 +28,29 @@
 
 
 ## Requerimientos
-1. **Node.js**: Necesario tener instalado Node.js (versión recomendada: v22.14.0 o superior)
+1. **Node.js**: Necesario tener instalado Node.js (versión recomendada: v22.14.0 o superior) [Descarga Node.js](https://nodejs.org/es/download)  
+Puedes ver la versión de Node.js en tu máquina mediante el siguiente comando en el terminal: 
+```bash
+node -v
+```
 2. **Express**: El framework Express debes tenerlo instalado en tu proyecto.
-
 ```bash
 npm install express
 ```
+3. Puedes instalar un IDE para ver el proyecto, se ha utilizado y se recomienda [Visual Studio Code](https://code.visualstudio.com/download). Esto es una herramienta prescindible para ejecutar el proyecto.  
+  
+Una vez instaladas las herramientas necesarias, tienes dos formas de ejecutar el **servidor web** y así visualizar la tienda online
+1. Abre una terminal y desde la linea de comandos puedes clonar el repositorio mediante lo siguiente
+```bash
+git clone https://github.com/mfernandezn2021/LTAW-Practicas.git
+```
+Después, accede a la ubicación donde tengas los archivos del repositorio hasta la carpeta P1. Y en la carpeta P1 ejecuta lo siguiente:
+```bash
+node tienda.js
+```
+  
+Al ejecutar esto podrás ver en el terminal que el servidor HTTP está funcionando y se muestra una URL.
+- Para acceder a la tienda online tienes dos opciones: 
+  - Pinchar en la URL que se observa en el terminal
+  - Abrir el navegador y en la barra de busqueda escribe lo siguiente ```https://localhost:2000/```
 
