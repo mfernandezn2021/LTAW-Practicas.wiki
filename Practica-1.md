@@ -9,8 +9,10 @@
   - [Servidor web](#servidor-web)
 - [Requerimientos](#requerimientos)
 - [Ejecución del Servidor](#ejecución-del-servidor)
-- [Código del Servidor](#código-del-servidor)
-- [Explicación del Código](#explicación-del-código)
+  - [Proceso de cierre del servidor](#proceso-de-cierre-del-servidor)
+- [Documentación técnica](#documentación-técnica)
+  - [Estructura del Proyecto](#estructura-del-proyecto)
+- [Mejoras](#mejoras)
 
 
 ## Descripción General
@@ -33,12 +35,9 @@ Puedes ver la versión de Node.js en tu máquina mediante el siguiente comando e
 ```bash
 node -v
 ```
-2. **Express**: El framework Express debes tenerlo instalado en tu proyecto.
-```bash
-npm install express
-```
-3. Puedes instalar un IDE para ver el proyecto, se ha utilizado y se recomienda [Visual Studio Code](https://code.visualstudio.com/download). Esto es una herramienta prescindible para ejecutar el proyecto.  
+2. Puedes instalar un IDE para ver el proyecto, se ha utilizado y se recomienda [Visual Studio Code](https://code.visualstudio.com/download). Esto es una herramienta prescindible para ejecutar el proyecto.  
 
+**Compatible con todos los sistemas operativos mientras se tenga instalado node.js**
 
 ## Ejecución del Servidor
 Una vez instaladas las herramientas necesarias, puedes ejecutar el **servidor web** y así visualizar la tienda online
@@ -64,3 +63,21 @@ Para cerrar el servidor HTTP, se debe presionar ```Ctrl + C```
 ## Documentación técnica
 Este proyecto consiste en el desarrollo de una tienda online, con un servidor HTTP que maneje solicitudes y sirva los archivos que se encuentran en memoria, también puede generar una página de error personalizada si es que algún recurso solicitado no está disponible.
 
+### Estructura del Proyecto
+```
+P1/                              # Carpeta de la Práctica 1
+├── tienda.js                    # Servidor web en Node.js
+├── public/                      # Archivos estáticos
+│   │── index.html               # Página principal de la tienda
+│   │── producto1.html           # Producto 1
+│   │── producto2.html           # Producto 2
+│   │── producto3.html           # Producto 3
+│   │── css/                     # Carpeta de hojas de estilo
+│   │   │── styles.css           # Hoja de estilos CSS 
+│   │── img/                     # Carpeta de imágenes
+│   └── js/                      # Carpeta de script JavaScript
+│       └── script.js            # Código JavaScript con funcionalidades
+```
+## Mejoras
+* Se ha aplicado una organización por carpetas para que haya una navegacion más intuitiva por el sistema de archivos
+* Utilización de un favicon
