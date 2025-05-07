@@ -5,6 +5,7 @@
 
 * [Manual de Usuario](#Manual-de-Usuario)
   * [Requisitos](#Requisitos)
+  * [Dependencias](#Dependencias)
   * [¿Cómo poner en marcha el proyecto?](#cómo-poner-en-marcha-el-proyecto)
   * [Acceso al Chat](#acceso-al-chat)
   * [Uso del chat](#uso-del-chat)
@@ -31,7 +32,6 @@
 git clone https://github.com/mfernandezn2021/LTAW-Practicas.git
 ```
 ## ¿Cómo poner en marcha el proyecto?
-
 Puedes ejecutar el chat de dos formas:
 
 - **Terminal con Node.js:**
@@ -40,9 +40,15 @@ Puedes ejecutar el chat de dos formas:
 ```bash
 cd LTAW-Practicas/P3/
 ``` 
+  3. Si es la primera vez, instala dependencias que necesites con `npm install`.
 
-  3. Si es la primera vez, instala dependencias con `npm install`.
-  4. Ejecuta `node server.js`.
+> [!WARNING]  
+> Si es la **primera** vez **arrancando** el proyecto es **necesario instalar** todas las [**dependencias**](#dependencias). Para instalar estas dependencias debes utilizar `npm install <dependencia>`
+
+  4. Ejecuta en el terminal lo siguiente: 
+```bash
+node server.js
+```
 
 - **Terminal con NPM:**
   1. Abre una terminal en `P3`.
@@ -51,30 +57,80 @@ cd LTAW-Practicas/P3/
 
 
 ## Acceso al Chat
-
+Una vez instaladas las dependencias y ejecutado el último paso de las dos formas que tenemos de poner en marcha el proyecto, se hará lo siguiente. 
 - Abre tu navegador y entra en `http://localhost:8000/` (o haz clic en la URL que aparece en la terminal).
 
-## Uso del chat
+> [!WARNING]
+> En caso de que haya un error con el puerto puedes cambiarlo en el fichero `server.js`. En caso de que salga algún otro error como (module not found), entonces verifica que se hayan instalado las dependencias correctamente. Probablemente tengas que ejecutar el comando con `npm install <dependenciaQueHaDadoError>`
 
-- Ingresa un nombre de usuario único.
-- Accede al chat general o inicia chats privados con otros usuarios conectados.
+## Uso del chat
+- Ingresa un nombre de usuario único. El que quieras, no hay restricción alguna, simplemente que no exista el nombre de usuario desde que se ha ejecutado.
+- Accede al chat general o inicia chats privados con otros usuarios conectados. Verás que los usuarios conectados aparecen en la columna ubicada en la parte de la izquierda de la pantalla.
 - Los mensajes se envían y reciben en tiempo real (WebSocket).
-- Puedes cerrar sesión desde la interfaz.
+- Puedes cerrar sesión cerrando la pestaña del navegador.
 
 ## Cierre del servidor
-
 - En terminal: pulsa `Ctrl + C`.
-- En VS Code: pulsa el botón de stop (■) en la terminal integrada.
-
----
 
 # Documentación Técnica
 
 ## Estructura del Proyecto
+```
+P3/
+server.js # Servidor principal
+└── public/
+├── favicon.ico       # Icono página web
+├── index.html        # Página de inicio
+├── user.html         # Interfaz del chat
+├── styles.css        # Estilos página principal
+├── user.css          # Estilos del chat
+├── script.js         # Funcionalidad inicio de sesión (página de inicio)
+└── user.js           # Funcionalidad del chat
+```
+
+
+## Tecnologías Utilizadas
+
+ Para la parte **Backend** se ha utilizado lo siguiente: Node.js, Express, Socket.io, fs, path, colors.
+ Para la parte **Frontend** se ha utilizado: HTML, CSS, JavaScript.
 
 
 
 
+
+
+
+
+## Página Principal
+
+- Permite ingresar y validar un nombre de usuario único.
+- Redirige al chat tras el registro.
+
+## Interfaz del Chat
+
+- Menú superior: logo, usuario, botón de cerrar sesión.
+- Barra lateral: lista de usuarios y chats privados.
+- Área principal: mensajes y entrada de texto.
+- Notificaciones sonoras para mensajes.
+
+## Flujo de Uso
+
+1. Acceso a la página principal y registro de usuario.
+2. Redirección al chat e inicio de sesión.
+3. Envío/recepción de mensajes en tiempo real.
+4. Posibilidad de chats privados y cierre de sesión.
+
+---
+
+# Mejoras
+
+- Mejorar la gestión de usuarios y la persistencia de mensajes.
+- Añadir autenticación y cifrado de mensajes.
+- Mejorar la interfaz y experiencia de usuario.
+
+# Licencia
+
+Consulta el archivo `LICENSE` incluido en el repositorio para más información.
 
 
 
