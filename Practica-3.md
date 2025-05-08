@@ -5,7 +5,6 @@
 
 * [Manual de Usuario](#Manual-de-Usuario)
   * [Requisitos](#Requisitos)
-  * [Dependencias](#Dependencias)
   * [¿Cómo poner en marcha el proyecto?](#cómo-poner-en-marcha-el-proyecto)
   * [Acceso al Chat](#acceso-al-chat)
   * [Uso del chat](#uso-del-chat)
@@ -18,7 +17,7 @@
   * [Interfaz del Chat](#interfaz-del-chat)
   * [Flujo de Uso](#flujo-de-uso)
 
-* [Mejoras](#mejoras)
+* [Mejoras implementadas](#mejoras-implementadas)
 * [Licencia](#Licencia)
 
 ---
@@ -40,7 +39,7 @@ Puedes ejecutar el chat de dos formas:
 ```bash
 cd LTAW-Practicas/P3/
 ``` 
-  3. Si es la primera vez, instala dependencias que necesites con `npm install`.
+  3. Si es la primera vez, instala **dependencias** que necesites con `npm install`.
 
 > [!WARNING]  
 > Si es la **primera** vez **arrancando** el proyecto es **necesario instalar** todas las [**dependencias**](#dependencias). Para instalar estas dependencias debes utilizar `npm install <dependencia>`
@@ -90,51 +89,32 @@ server.js # Servidor principal
 
 
 ## Tecnologías Utilizadas
-
  Para la parte **Backend** se ha utilizado lo siguiente: Node.js, Express, Socket.io, fs, path, colors.
  Para la parte **Frontend** se ha utilizado: HTML, CSS, JavaScript.
 
-
-
-
-
-
-
-
 ## Página Principal
-
 - Permite ingresar y validar un nombre de usuario único.
-- Redirige al chat tras el registro.
+- Redirige al chat tras el registro (haz click en el botón o presiona la tecla de **enter**.
 
 ## Interfaz del Chat
-
-- Menú superior: logo, usuario, botón de cerrar sesión.
-- Barra lateral: lista de usuarios y chats privados.
+- Barra lateral: lista de usuarios conectados, chat general para comunicación grupal y chats privados.
 - Área principal: mensajes y entrada de texto.
-- Notificaciones sonoras para mensajes.
 
 ## Flujo de Uso
-
 1. Acceso a la página principal y registro de usuario.
 2. Redirección al chat e inicio de sesión.
-3. Envío/recepción de mensajes en tiempo real.
-4. Posibilidad de chats privados y cierre de sesión.
+3. Envío/recepción de mensajes en tiempo real, ya sea por chat general o por chat privado.
+4. Posibilidad de chats privados.
 
----
-
-# Mejoras
-
+# Mejoras implementadas
 - Mejorar la gestión de usuarios y la persistencia de mensajes.
 - Añadir autenticación y cifrado de mensajes.
 - Mejorar la interfaz y experiencia de usuario.
 
-# Licencia
-
-Consulta el archivo `LICENSE` incluido en el repositorio para más información.
-
-
-
-
+## Posibles mejoras
+ * Añadir sonido a modo de notificación, algo se encuentra comentado en el código para que sea algo más orientativo.
+ * Número de mensajes no leídos.
+ * Añadir boton de cierre de sesión y vuelta a página principal.
 
 
 ## 📚 **Licencia**
