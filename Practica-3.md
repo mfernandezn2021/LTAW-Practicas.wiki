@@ -18,9 +18,10 @@
   * [Flujo de Uso](#flujo-de-uso)
 
 * [Mejoras implementadas](#mejoras-implementadas)
+* [Posibles mejoras](#posibles-mejoras)
 * [Licencia](#Licencia)
 
----
+
 # Manual de Usuario
 
 ## Requisitos
