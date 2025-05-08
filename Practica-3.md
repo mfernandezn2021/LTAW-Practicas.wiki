@@ -8,6 +8,7 @@
   * [¿Cómo poner en marcha el proyecto?](#cómo-poner-en-marcha-el-proyecto)
   * [Acceso al Chat](#acceso-al-chat)
   * [Uso del chat](#uso-del-chat)
+  * [Comandos Disponibles](
   * [Cierre del servidor](#cierre-del-servidor)
 
 * [Documentación Técnica](#Documentación-Técnica)
@@ -68,6 +69,12 @@ Una vez instaladas las dependencias y ejecutado el último paso de las dos forma
 - Accede al chat general o inicia chats privados con otros usuarios conectados. Verás que los usuarios conectados aparecen en la columna ubicada en la parte de la izquierda de la pantalla.
 - Los mensajes se envían y reciben en tiempo real (WebSocket).
 - Puedes cerrar sesión cerrando la pestaña del navegador.
+
+### Comandos Disponibles
+- `/help`: Muestra todos los comandos.
+- `/list`: Muestra los usuarios conectados.
+- `/hello`: Recibe un saludo del servidor.
+- `/date`: Muestra la fecha y hora actuales.
 
 ## Cierre del servidor
 - En terminal: pulsa `Ctrl + C`.
