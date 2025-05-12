@@ -1,21 +1,27 @@
-# Estructura del Proyecto - Práctica 4: Chat con Electron y Panel de Administración
+# Chat con Electron y Panel de Administración
 
 Este proyecto implementa un chat multiusuario en tiempo real, con una interfaz de administración desarrollada en Electron. El panel de administración muestra información relevante del servidor, usuarios conectados, mensajes en tiempo real y un código QR para facilitar el acceso al chat desde otros dispositivos.
+
 
 # Índice de la Wiki
 
 1. [Descripción General](#descripción-general)
 2. [Estructura del Proyecto](#estructura-del-proyecto)
-3. [Funcionamiento](#funcionamiento)
-    - [Inicio del Servidor](#1-inicio-del-servidor)
-    - [Panel de Administración (Electron)](#2-panel-de-administración-electron)
-    - [Interfaz de Usuario del Chat](#3-interfaz-de-usuario-del-chat)
+3. [Descripción de los Componentes](#descripción-de-los-componentes)
 4. [Instalación y Ejecución](#instalación-y-ejecución)
 5. [Tecnologías Utilizadas](#tecnologías-utilizadas)
-6. [Capturas de Pantalla](#capturas-de-pantalla)
-7. [Posibles Mejoras](#posibles-mejoras)
+6. [Posibles Mejoras](#posibles-mejoras)
 
-## Estructura de Carpetas y Archivos
+
+## Descripción General
+
+> **Chat multiusuario en tiempo real**  
+> Aplicación de escritorio multiplataforma desarrollada con Electron, que integra un servidor de chat (Node.js + Express + Socket.io) y un panel de administración visual para monitorear y gestionar la actividad del chat.  
+>  
+> El panel de administración permite visualizar información del sistema, usuarios conectados, mensajes en tiempo real y facilita el acceso al chat mediante un código QR. También se tiene un botón para realizar el envío de mensajes de prueba.
+
+
+## Estructura del proyecto
 ```
 P4/ 
 │ 
@@ -74,4 +80,51 @@ P4/
   - **user.js**: Lógica del chat (mensajes, usuarios, comandos)
   - **user.css**: Estilos del chat de usuario
 
-## Flujo General
+
+## Instalación y Ejecución
+
+### ⚡ Requisitos Previos
+
+- [Node.js](https://nodejs.org/) (recomendado LTS)
+- npm (gestor de paquetes de Node.js)
+
+### 🛠️ Instalación
+
+1. **Clona el repositorio:**
+```bash
+git clone https://github.com/mfernandezn2021/LTAW-Practicas.git
+cd P4
+```
+2. **Instala las dependencias:**
+```bash
+npm install
+```
+3. **(OPCIONAL) Instala Electron de otra manera si no se instaló automaticamente**
+```bash
+npm install electron --save-dev
+```
+
+### 🚀 Ejecución
+
+- **Desde npm:** ```bash npm start```
+Debes asegurarte que tu `package.json` contenga lo siguiente:
+```
+"scripts":{
+"start":"electron ."
+}
+```
+
+ * El panel de administración se abrirá automáticamente y el servidor de chat quedará disponible para conexiones desde otros dispositivos en la red local.
+
+## Tecnologías Utilizadas
+
+| Tecnología   | Descripción                                                                                  |
+|--------------|---------------------------------------------------------------------------------------------|
+| **Electron** | Framework para crear aplicaciones de escritorio multiplataforma con HTML, CSS y JavaScript. |
+| **Node.js**  | Entorno de ejecución para JavaScript en el servidor.                                        |
+| **Express**  | Framework minimalista para servidores HTTP con Node.js.                                      |
+| **Socket.io**| Comunicación en tiempo real basada en WebSockets.                                           |
+| **HTML/CSS/JS** | Lenguajes estándar para el desarrollo de interfaces web.                                 |
+
+
+
