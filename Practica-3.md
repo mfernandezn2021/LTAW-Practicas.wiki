@@ -8,7 +8,7 @@
   * [¿Cómo poner en marcha el proyecto?](#cómo-poner-en-marcha-el-proyecto)
   * [Acceso al Chat](#acceso-al-chat)
   * [Uso del chat](#uso-del-chat)
-  * [Comandos Disponibles](
+  * [Comandos Disponibles](#comandos-disponibles)
   * [Cierre del servidor](#cierre-del-servidor)
 
 * [Documentación Técnica](#Documentación-Técnica)
