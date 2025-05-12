@@ -126,10 +126,11 @@ server.js # Servidor principal
  * Añadir boton de cierre de sesión y vuelta a página principal.
 
 
+
 ## 📚 **Licencia**
 
 Este proyecto está licenciado bajo **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA)**.
 
 [LTAW-Practicas](https://github.com/mfernandezn2021/LTAW-Practicas)© 2025 by [Mario Fernández Navarro](https://github.com/mfernandezn2021) is licensed under **Creative Commons Attribution-NoDerivatives 4.0 International**
 
-[![Licencia](https://github.com/mfernandezn2021/LTAW-Practicas/blob/main/P0/wiki/by-nd.png)](https://creativecommons.org/licenses/by-sa/4.0/)
+![Licencia](https://github.com/mfernandezn2021/LTAW-Practicas/blob/main/P0/wiki/Logo-cc-by-sa.svg)
