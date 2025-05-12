@@ -127,4 +127,23 @@ Debes asegurarte que tu `package.json` contenga lo siguiente:
 | **HTML/CSS/JS** | Lenguajes estándar para el desarrollo de interfaces web.                                 |
 
 
+## Posibles Mejoras
 
+- 🔒 **Autenticación avanzada:** Soporte para contraseñas o login social (Google, GitHub, etc.).
+- 💾 **Persistencia de mensajes:** Almacenamiento en base de datos (MongoDB, SQLite, etc.).
+- 📎 **Envío de archivos:** Permitir compartir imágenes y documentos.
+- 🔔 **Notificaciones push:** Avisos de nuevos mensajes en escritorio.
+- 🌐 **Soporte multilingüe:** Interfaz disponible en varios idiomas.
+- 🛡️ **Herramientas de administración:** Expulsión/bloqueo de usuarios, reportes y estadísticas.
+- 📱 **Optimización móvil:** Mejorar la experiencia en dispositivos móviles.
+- 🔗 **Integración con APIs externas:** Conexión con sistemas CRM, bots, etc.
+
+
+
+## 📚 **Licencia**
+
+Este proyecto está licenciado bajo **Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA)**.
+
+[LTAW-Practicas](https://github.com/mfernandezn2021/LTAW-Practicas)© 2025 by [Mario Fernández Navarro](https://github.com/mfernandezn2021) is licensed under **Creative Commons Attribution-NoDerivatives 4.0 International**
+
+![Licencia](https://github.com/mfernandezn2021/LTAW-Practicas/blob/main/P0/wiki/Logo-cc-by-sa.svg)
