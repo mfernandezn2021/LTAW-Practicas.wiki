@@ -1,4 +1,4 @@
-# Práctica 3: Chat
+# Chat en entorno Web
 Con esta práctica se pretende programar una aplicación Web de chat utilizando websockets a través de la biblioteca Socket.io
 
 # Índice
