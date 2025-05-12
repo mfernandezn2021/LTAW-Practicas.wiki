@@ -1,4 +1,4 @@
-# Práctica 1: Tienda Online Productos electrónicos
+# Tienda Online Productos electrónicos
 
  En esta wiki encontrarás una descripción del funcionamiento del servidor HTTP implementado para servir distintos archivos con un mapeo de tipos MIME.
 
@@ -81,3 +81,4 @@ P1/                              # Carpeta de la Práctica 1
 ## Mejoras
 * Se ha aplicado una organización por carpetas para que haya una navegacion más intuitiva por el sistema de archivos
 * Utilización de un favicon
+
