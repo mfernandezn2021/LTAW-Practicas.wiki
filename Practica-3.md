@@ -1,4 +1,5 @@
 # Práctica 3: Chat
+Con esta práctica se pretende programar una aplicación Web de chat utilizando websockets a través de la biblioteca Socket.io
 
 # Índice
 * [Especificaciones](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/L9:-Practica-3_1#práctica-3-especifiaciones)
@@ -11,7 +12,7 @@
   * [Comandos Disponibles](#comandos-disponibles)
   * [Cierre del servidor](#cierre-del-servidor)
 
-* [Documentación Técnica](#Documentación-Técnica)
+* [Documentacióhttps://github.com/mfernandezn2021/LTAW-Practicas/wiki/_newn Técnica](#Documentación-Técnica)
   * [Estructura del Proyecto](#estructura-del-proyecto)
   * [Tecnologías Utilizadas](#tecnologías-utilizadas)
   * [Página Principal](#página-principal)
