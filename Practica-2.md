@@ -25,7 +25,7 @@ Este proyecto es una **tienda online de electrónica** desarrollada en Node.js p
 ---
 
 ## 2. Estructura del Proyecto
-
+```
 P2/
 ├── tienda.js                # Servidor Node.js
 ├── public/
@@ -50,7 +50,7 @@ P2/
 │       ├── producto3.jpg
 │       └── favicon.ico
 └── README.md
-
+```
 
 ---
 
