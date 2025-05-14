@@ -106,7 +106,7 @@ npm install electron --save-dev
 
 ### 🚀 Ejecución
 
-- **Desde npm:** ```bash npm start```
+- **Desde npm:** ```npm start```
 Debes asegurarte que tu `package.json` contenga lo siguiente:
 ```
 "scripts":{
